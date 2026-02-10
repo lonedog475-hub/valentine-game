@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Valentine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Screen 1: Intro + 3-heart instructions -->
+    <section id="screen-intro" class="screen active">
+      <div class="card">
+        <h1>Hey, <span id="her name">Beautiful Shamoya</span> ❤️</h1>
+        <p class="text">
+          I made you a little game. Tap the hearts in the correct order to unlock a secret question.
+        </p>
+        <p class="text small">
+          Hint: Start with the one that feels like the beginning of our story.
+        </p>
+
+        <div class="hearts-row">
+          <button class="heart-button" data-order="1">
+            <span class="heart-label">1</span>
+            <span class="heart-shape"></span>
+          </button>
+          <button class="heart-button" data-order="2">
+            <span class="heart-label">2</span>
+            <span class="heart-shape"></span>
+          </button>
+          <button class="heart-button" data-order="3">
+            <span class="heart-label">3</span>
+            <span class="heart-shape"></span>
+          </button>
+        </div>
+
+        <p id="heart-status" class="text status">
+          Tap heart 1, then 2, then 3.
+        </p>
+      </div>
+    </section>
+
+    <!-- Screen 2: Main question -->
+    <section id="screen-question" class="screen">
+      <div class="card">
+        <h1>One last question… 💌</h1>
+        <p class="text">
+          Will you be my valentine this year?
+        </p>
+
+        <div class="buttons-row">
+          <button id="btn-yes" class="choice-btn yes">Yes 💖</button>
+          <button id="btn-no" class="choice-btn no">No 💔</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 3: YES result (cupid / hearts) -->
+    <section id="screen-yes" class="screen">
+      <div class="card">
+        <div class="cupid-wrapper">
+          <div class="cupid">
+            <div class="cupid-body"></div>
+            <div class="cupid-wing wing-left"></div>
+            <div class="cupid-wing wing-right"></div>
+            <div class="cupid-bow"></div>
+            <div class="cupid-arrow"></div>
+          </div>
+          <div class="floating-hearts">
+            <span class="fh fh1">❤</span>
+            <span class="fh fh2">❤</span>
+            <span class="fh fh3">❤</span>
+          </div>
+        </div>
+        <h1>Yay! 💘</h1>
+        <p class="text">
+          Thank you for saying yes. I’m really happy I get to call you my valentine.
+        </p>
+        <p class="text">
+          Even though we’re far apart, my heart is right there with you.
+        </p>
+        <p class="text small">
+          Love, Fabio
+        </p>
+      </div>
+    </section>
+
+    <!-- Screen 4: NO result (jokey broken heart) -->
+    <section id="screen-no" class="screen">
+      <div class="card">
+        <div class="broken-heart-wrapper">
+          <div class="broken-heart">
+            <div class="half left"></div>
+            <div class="half right"></div>
+          </div>
+        </div>
+        <h1>Wait… wrong button 😅</h1>
+        <p class="text">
+          That can’t be right. My heart refuses to accept this answer.
+        </p>
+        <p class="text">
+          Let’s pretend you sneezed and tapped the wrong one. Try again?
+        </p>
+        <button id="btn-back-to-question" class="choice-btn yes">
+          Okay, take me back 💗
+        </button>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
